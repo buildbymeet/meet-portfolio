@@ -25,11 +25,11 @@ export function SectionTitle({ kanji, eyebrow, title }) {
   return (
     <div className="mb-14 grid gap-y-5 md:mb-20 md:grid-cols-12 md:gap-x-6">
       <Reveal className="md:col-span-4">
-        <p className="mono text-sm tracking-[.2em] text-blade">{kanji}</p>
-        <p className="mono mt-2 text-xs tracking-[.2em] text-white/45 uppercase">{eyebrow}</p>
+        <p className="mono text-sm text-blade">{kanji}</p>
+        <p className="mono mt-2 text-sm text-white/50">{eyebrow}</p>
       </Reveal>
       <Reveal className="md:col-span-8">
-        <h2 className="display text-[clamp(2.5rem,7vw,6.5rem)] leading-[.95] text-white">{title}</h2>
+        <h2 className="display text-[clamp(2.5rem,6.4vw,5.8rem)] leading-[1] text-white">{title}</h2>
       </Reveal>
     </div>
   )

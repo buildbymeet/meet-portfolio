@@ -20,17 +20,17 @@ function Row({ items, cls }) {
 export default function Arsenal() {
   return (
     <section id="arsenal" className="relative py-24 md:py-36">
-      <div className="mx-auto max-w-[90rem] px-6 md:px-[4.5rem]"><SectionTitle kanji="S/04" eyebrow="Tech stack" title="Tools I ship with" /></div>
+      <div className="mx-auto max-w-[90rem] px-6 md:px-[4.5rem]"><SectionTitle kanji="04 / Stack" eyebrow="What I work with" title="The tools I use" /></div>
       <Row items={stackRow1} cls="marquee-l" />
       <Row items={stackRow2} cls="marquee-r" />
 
-      <div className="mx-auto mt-20 grid max-w-[90rem] gap-12 px-6 md:grid-cols-3 md:px-[4.5rem]">
+      <div className="mx-auto mt-20 grid max-w-[90rem] gap-12 px-6 md:grid-cols-2 lg:grid-cols-4 md:px-[4.5rem]">
         {skillGroups.map((g, i) => (
           <Reveal key={g.title} delay={i * 0.08}>
             <p className="mb-5"><span className="tag">[{String(i + 1).padStart(2, '0')}] {g.title}</span></p>
             <ul className="border-t border-white/20">
               {g.items.map((it) => (
-                <li key={it} className="border-b border-white/10 py-3 text-lg font-light text-white/80 transition hover:translate-x-2 hover:text-blade">{it}</li>
+                <li key={it} className="border-b border-white/10 py-3 text-lg text-white/80 transition hover:translate-x-2 hover:text-blade">{it}</li>
               ))}
             </ul>
           </Reveal>

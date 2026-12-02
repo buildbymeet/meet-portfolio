@@ -6,7 +6,7 @@ import { scrollTo } from './ui.jsx'
 export const sections = [
   ['#top', 'Home', 'HOME'],
   ['#about', 'About', 'ABOUT'],
-  ['#expertise', 'Expertise', 'EXPERTISE'],
+  ['#expertise', 'What I do', 'WHAT I DO'],
   ['#arsenal', 'Stack', 'STACK'],
   ['#work', 'Works', 'WORKS'],
   ['#journey', 'Journey', 'JOURNEY'],
@@ -31,14 +31,14 @@ export default function Nav() {
           <span className="grid h-7 w-7 place-items-center rounded-md border border-blade/70 font-mono text-[.7rem] text-blade">{'</>'}</span> MEET
         </a>
         <nav className="absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 items-center gap-10 md:flex" aria-label="Primary">
-          {[['#work', 'Works'], ['#expertise', 'Expertise'], ['#journey', 'Journey']].map(([h, l]) => (
+          {[['#work', 'Works'], ['#expertise', 'What I do'], ['#journey', 'Journey']].map(([h, l]) => (
             <a key={h} href={h} onClick={(e) => go(e, h)} className="nav-link">{l}</a>
           ))}
         </nav>
         <div className="flex items-center gap-5 md:gap-7">
           <span className="hidden md:block"><a href="#contact" onClick={(e) => go(e, '#contact')} className="pill">Contact / Hire me</a></span>
-          <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="mono text-sm tracking-[.14em] text-white">
-            {open ? 'CLOSE ✕' : 'MENU'}
+          <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className="mono text-sm text-white">
+            {open ? 'Close ✕' : 'Menu'}
           </button>
         </div>
       </header>
@@ -56,13 +56,14 @@ export default function Nav() {
                     <motion.li key={h} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.05 + i * 0.05 }}>
                       <a href={h} onClick={(e) => go(e, h)} className="group flex items-baseline gap-4">
                         <span className="mono text-base text-blade md:text-xl">/ {String(i + 1).padStart(2, '0')}</span>
-                        <span className="font-extralight transition-transform duration-300 group-hover:translate-x-4 group-hover:text-white">{l}</span>
+                        <span className="display font-medium transition-transform duration-300 group-hover:translate-x-4 group-hover:text-white">{l}</span>
                       </a>
                     </motion.li>
                   ))}
                 </ul>
                 <div className="mt-12 grid gap-2 text-xl md:text-2xl">
                   <a href={`mailto:${profile.email}`} className="w-fit break-all hover:text-blade">{profile.email}</a>
+                  <a href={profile.phoneHref} className="w-fit hover:text-blade">{profile.phone}</a>
                   <span className="text-white/60">{profile.location}</span>
                 </div>
                 <div className="mono mt-8 flex flex-wrap gap-x-6 gap-y-2 text-base text-white/60">
@@ -72,7 +73,7 @@ export default function Nav() {
               </div>
               <div className="px-box relative hidden aspect-[900/1100] max-h-[70vh] justify-self-center bg-black md:block">
                 <img src="./demo/shots/dashboard.png" alt="" className="h-full w-full object-cover object-left-top opacity-80" />
-                <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent p-5 pt-16 text-xl uppercase leading-tight">Building reliable software for real businesses</p>
+                <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent p-5 pt-16 text-xl leading-tight">Jay Jewellers ERP, one of my live projects</p>
               </div>
             </div>
           </motion.div>
