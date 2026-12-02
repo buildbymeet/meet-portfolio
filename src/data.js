@@ -93,10 +93,29 @@ export const projects = [
 
 // PLACEHOLDER timeline: replace with your real journey
 export const experience = [
-  { place: 'BuildByMeet', role: 'Founder & Software Developer', date: '2025 - Present', text: 'Designing and building custom ERP, billing and web software for small and mid-size businesses.' },
-  { place: 'Freelance Projects', role: 'Full-Stack Developer', date: '2023 - 2025', text: 'PLACEHOLDER: Delivered Java Spring Boot and React applications for retail clients.' },
+  { place: 'BuildByMeet', role: 'Founder & Software Developer', date: '2025 - Present', s: 2025, e: 2026.9, live: true, text: 'Designing and building custom ERP, billing and web software for small and mid-size businesses.' },
+  { place: 'Freelance Projects', role: 'Full-Stack Developer', date: '2023 - 2025', s: 2023, e: 2025, text: 'PLACEHOLDER: Delivered Java Spring Boot and React applications for retail clients.' },
 ]
 export const education = [
   { place: 'University / College Name', role: 'Degree, Field of Study', date: 'Year - Year', text: 'PLACEHOLDER: Add your real education details here.' },
   { place: 'Self-learning', role: 'Java, Spring Boot, React, PostgreSQL', date: 'Ongoing', text: 'Building real projects, reading docs and shipping software end to end.' },
 ]
+
+// Numbers shown in the stats grid. Counted from this repo; edit freely.
+export const stats = [
+  { n: 28, suffix: '', label: 'Database tables in the flagship ERP' },
+  { n: 7, suffix: '', label: 'Working screens in the live demo' },
+  { n: 20, suffix: '+', label: 'Tools and technologies in my stack' },
+  { n: 100, suffix: '%', label: 'Built end to end: API, UI and deploy' },
+]
+
+export const manifest =
+  'I build the software that runs a business: billing, stock, accounts and dashboards, from the Spring Boot API to the React screen your team uses every day.'
+
+export const socials = () =>
+  [
+    ['GitHub', profile.github],
+    ['LinkedIn', profile.linkedin],
+    ['Instagram', profile.instagram],
+    ['Email', `mailto:${profile.email}`],
+  ].filter(([, href]) => href)

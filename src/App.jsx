@@ -5,6 +5,8 @@ import Loader from './components/Loader.jsx'
 import Cursor from './components/Cursor.jsx'
 import Nav from './components/Nav.jsx'
 import Hero from './components/Hero.jsx'
+import Hud from './components/Hud.jsx'
+import About from './components/About.jsx'
 import Services from './components/Services.jsx'
 import Arsenal from './components/Arsenal.jsx'
 import Projects from './components/Projects.jsx'
@@ -35,10 +37,14 @@ export default function App() {
     <div className="grain">
       <Cursor />
       <Loader onDone={() => setLoaded(true)} />
-      <motion.div style={{ scaleX: bar }} className="fixed left-0 top-0 z-[70] h-[2px] w-full origin-left bg-blade" />
+      <motion.div style={{ scaleX: bar, background: 'var(--grad)' }} className="fixed left-0 top-0 z-[70] h-[3px] w-full origin-left" />
+      <div className="vig" />
+      <div className="spot" />
+      <Hud />
       <Nav />
       <motion.main initial={{ opacity: 0 }} animate={{ opacity: loaded ? 1 : 0 }} transition={{ duration: 0.8 }}>
         <Hero ready={loaded} />
+        <About />
         <Services />
         <Arsenal />
         <Projects />

@@ -1,36 +1,50 @@
 import { education, experience } from '../data.js'
-import { Glass, Reveal, SectionTitle } from './ui.jsx'
+import { Reveal } from './ui.jsx'
 
-function Column({ title, kanji, items }) {
+const FROM = 2023
+const TO = 2027
+const pct = (y) => `${((y - FROM) / (TO - FROM)) * 100}%`
+
+function Group({ n, title, items, track }) {
   return (
-    <div>
-      <h3 className="mb-8 flex items-center gap-3 font-display text-2xl font-extrabold uppercase text-white"><span className="font-jp text-blade">{kanji}</span>{title}</h3>
-      <div className="relative space-y-6 border-l border-white/10 pl-8">
-        {items.map((it, i) => (
-          <Reveal key={it.place} delay={i * 0.1}>
-            <div className="relative">
-              <span className="absolute -left-[37px] top-6 h-3 w-3 rounded-full bg-blade shadow-[0_0_14px_#22d3ee]" />
-              <Glass className="p-6">
-                <p className="mb-1 text-xs uppercase tracking-[0.25em] text-blade">{it.date}</p>
-                <h4 className="font-display text-xl font-extrabold text-white">{it.place}</h4>
-                <p className="mb-3 text-sm text-zinc-300">{it.role}</p>
-                <p className="text-sm leading-relaxed text-zinc-400">{it.text}</p>
-              </Glass>
-            </div>
+    <div className="mt-14">
+      <Reveal><p><span className="tag">[{n}] {title}</span></p></Reveal>
+      <ul className="mt-6 border-t border-white/20">
+        {items.map((it) => (
+          <Reveal key={it.place + it.role}>
+            <li className="j-row" tabIndex={0}>
+              <div className="grid gap-1 py-6 md:grid-cols-[7fr_3fr_2fr] md:items-baseline md:gap-6">
+                <h4 className="j-title text-2xl md:text-3xl">{it.role}</h4>
+                <p className="text-white/55">{it.place}</p>
+                <p className="mono flex items-center gap-2 text-sm text-blade md:justify-end">
+                  {it.live && <i className="live-dot" aria-hidden />}{it.date}
+                </p>
+              </div>
+              <p className="max-w-3xl pb-6 text-white/45">{it.text}</p>
+              {track && it.s && <span className="j-track" aria-hidden><i style={{ left: pct(it.s), width: `${((it.e - it.s) / (TO - FROM)) * 100}%` }} /></span>}
+            </li>
           </Reveal>
         ))}
-      </div>
+      </ul>
     </div>
   )
 }
 
 export default function Timeline() {
   return (
-    <section id="journey" className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
-      <SectionTitle kanji="04" eyebrow="The path so far" title="Experience & Education" />
-      <div className="grid gap-14 md:grid-cols-2">
-        <Column title="Experience" kanji="▸" items={experience} />
-        <Column title="Education" kanji="▸" items={education} />
+    <section id="journey" className="glass-sec border-t border-white/10 px-6 py-24 md:px-[4.5rem] md:py-36">
+      <div className="grid gap-y-6 md:grid-cols-12 md:gap-x-6">
+        <Reveal className="md:col-span-4"><p className="mono text-sm tracking-[.2em] text-blade">CV/06</p></Reveal>
+        <Reveal className="md:col-span-8"><h2 className="display text-[clamp(2.5rem,7vw,7rem)] leading-[.95] text-white">My digital<br />journey</h2></Reveal>
+      </div>
+
+      <div className="relative mt-16">
+        <div className="mono relative h-8 border-b border-white/20 text-xs text-white/50" aria-hidden>
+          {[2023, 2024, 2025, 2026].map((y) => <span key={y} className="absolute bottom-1" style={{ left: pct(y) }}>{y}</span>)}
+          {Array.from({ length: 49 }).map((_, i) => <i key={i} className={`absolute bottom-0 w-px bg-white/30 ${i % 12 === 0 ? 'h-3' : 'h-1.5'}`} style={{ left: `${(i / 48) * 100}%` }} />)}
+        </div>
+        <Group n="01" title="Experience" items={experience} track />
+        <Group n="02" title="Education" items={education} />
       </div>
     </section>
   )
