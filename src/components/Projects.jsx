@@ -1,41 +1,57 @@
-import { ArrowUpRight } from 'lucide-react'
+import { useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
 import { projects } from '../data.js'
-import { Glass, Reveal, SectionTitle } from './ui.jsx'
+import { Reveal } from './ui.jsx'
 
 export default function Projects() {
+  const [a, setA] = useState(0)
+  const p = projects[a]
   return (
-    <section id="work" className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
-      <SectionTitle kanji="03" eyebrow="Selected work" title="Projects" />
-      <div className="space-y-8">
-        {projects.map((p) => (
-          <Reveal key={p.no}>
-            <Glass>
-              <div className="grid md:grid-cols-2">
-                <div className="relative overflow-hidden">
-                  <img src={p.image} alt={`${p.title} preview`} loading="lazy" className="h-64 w-full object-cover transition duration-700 group-hover:scale-105 md:h-full md:min-h-[22rem]" />
-                  <span className="absolute left-5 top-5 font-display text-5xl font-extrabold text-white/90">{p.no}</span>
-                </div>
-                <div className="flex flex-col justify-center p-8 md:p-12">
-                  <p className="mb-3 text-xs uppercase tracking-[0.3em] text-blade">{p.category}</p>
-                  <h3 className="mb-4 font-display text-4xl font-extrabold uppercase text-white md:text-5xl">{p.title}</h3>
-                  <p className="mb-6 leading-relaxed text-zinc-400">{p.text}</p>
-                  <ul className="mb-8 flex flex-wrap gap-2">
-                    {p.tags.map((t) => <li key={t} className="rounded-full border border-white/10 px-3 py-1 text-xs text-zinc-300">{t}</li>)}
-                  </ul>
-                  <div className="flex flex-wrap gap-3">
-                    <a href={p.demo || p.link} className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-cyan-400 to-violet-500 px-6 py-3 text-sm font-bold uppercase tracking-widest text-ink transition hover:gap-4 hover:shadow-[0_0_30px_rgba(34,211,238,.5)]">
-                      {p.demo ? 'Watch Demo' : 'Discover Case'} <ArrowUpRight size={18} />
-                    </a>
-                    {p.demo && p.link && p.link !== '#' && (
-                      <a href={p.link} target="_blank" rel="noreferrer" className="glass inline-flex w-fit items-center rounded-full px-6 py-3 text-sm font-semibold uppercase tracking-widest text-white transition hover:border-cyan-300/60">GitHub</a>
-                    )}
-                  </div>
-                </div>
-              </div>
-            </Glass>
-          </Reveal>
-        ))}
+    <section id="work" className="relative border-t border-white/10 px-6 py-24 md:px-[4.5rem] md:py-36">
+      <Reveal><p className="mono text-sm tracking-[.2em] text-gold">W/05 — SELECTED WORKS</p></Reveal>
+
+      <div className="mt-12 grid gap-12 lg:grid-cols-[1.1fr_1fr]">
+        <ul>
+          {projects.map((x, i) => (
+            <li key={x.no} className="border-b border-white/15">
+              <button
+                type="button" onMouseEnter={() => setA(i)} onFocus={() => setA(i)} onClick={() => setA(i)}
+                aria-pressed={a === i}
+                className={`group flex w-full items-baseline gap-5 py-5 text-left transition-all duration-300 ${a === i ? 'translate-x-3 text-white' : 'text-white/25 hover:text-white/60'}`}
+              >
+                <span className="mono text-sm tracking-[.15em] text-blade">{x.no}</span>
+                <span className="display text-[clamp(2.2rem,5.4vw,5rem)] font-light uppercase leading-none">{x.title}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+
+        <div>
+          <div className="px-box relative aspect-[1280/800] bg-black">
+            <AnimatePresence mode="wait">
+              <motion.img
+                key={p.image} src={p.image} alt={`${p.title} preview`} loading="lazy"
+                initial={{ clipPath: 'inset(0 0 100% 0)', scale: 1.08 }} animate={{ clipPath: 'inset(0 0 0% 0)', scale: 1 }} exit={{ opacity: 0 }}
+                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }} className="absolute inset-0 h-full w-full object-cover object-left-top"
+              />
+            </AnimatePresence>
+          </div>
+        </div>
       </div>
+
+      <AnimatePresence mode="wait">
+        <motion.div key={a} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.4 }} className="mt-10 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
+          <div className="max-w-3xl">
+            <p className="mono text-sm tracking-[.2em] text-blade">{p.category}</p>
+            <p className="mt-4 text-lg font-light leading-relaxed text-white/80">{p.text}</p>
+            <div className="mt-6 flex flex-wrap gap-2">{p.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <a href={p.demo || p.link} className="pill solid">{p.demo ? 'Watch demo' : 'View project'} ↗</a>
+            {p.demo && p.link && p.link !== '#' && <a href={p.link} target="_blank" rel="noreferrer" className="pill">GitHub ↗</a>}
+          </div>
+        </motion.div>
+      </AnimatePresence>
     </section>
   )
 }

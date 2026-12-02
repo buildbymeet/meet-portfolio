@@ -1,29 +1,54 @@
-import { Code2, Smartphone, Layers, Gauge } from 'lucide-react'
+import { useRef, useState } from 'react'
+import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion'
 import { services } from '../data.js'
-import { Glass, Reveal, SectionTitle } from './ui.jsx'
 
-const icons = { code: Code2, phone: Smartphone, layers: Layers, gauge: Gauge }
+// background shot per service (real screens from the demo)
+const bgs = ['./demo/shots/dashboard.png', './demo/shots/sales.png', './demo/shots/stock.png', './demo/shots/invoice.png']
+const tags = [
+  ['Inventory', 'Sales & Purchase', 'GST Billing', 'Ledgers'],
+  ['React', 'Spring Boot', 'JWT & Roles', 'Dashboards'],
+  ['Responsive', 'SEO', 'Fast Loading', 'Enquiry Forms'],
+  ['Docker', 'PostgreSQL', 'Redis', 'Backups'],
+]
 
+// sticky stage: scrolling the tall section steps through each service
 export default function Services() {
+  const ref = useRef(null)
+  const [i, setI] = useState(0)
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end end'] })
+  useMotionValueEvent(scrollYProgress, 'change', (p) => setI(Math.min(services.length - 1, Math.floor(p * services.length * 0.999))))
+  const s = services[i]
+
   return (
-    <section id="services" className="relative mx-auto max-w-6xl px-5 py-28 md:py-40">
-      <SectionTitle kanji="01" eyebrow="What I do" title="Services" />
-      <div className="grid gap-5 md:grid-cols-2">
-        {services.map((s, i) => {
-          const Icon = icons[s.icon]
-          return (
-            <Reveal key={s.title} delay={(i % 2) * 0.12}>
-              <Glass className="h-full p-8 md:p-10">
-                <div className="mb-10 flex items-start justify-between">
-                  <span className="font-display text-6xl font-extrabold stroke-text transition group-hover:text-blade/80">{String(i + 1).padStart(2, '0')}</span>
-                  <span className="grid h-12 w-12 place-items-center rounded-xl border border-white/10 bg-white/5 text-blade transition group-hover:bg-blade group-hover:text-white"><Icon size={22} /></span>
-                </div>
-                <h3 className="mb-3 font-display text-2xl font-extrabold uppercase text-white">{s.title}</h3>
-                <p className="leading-relaxed text-zinc-400">{s.text}</p>
-              </Glass>
-            </Reveal>
-          )
-        })}
+    <section id="expertise" ref={ref} style={{ height: `${services.length * 100 + 40}vh` }} className="relative">
+      <div className="sticky top-0 h-screen overflow-hidden bg-[#030706]">
+        <AnimatePresence>
+          <motion.div
+            key={i} initial={{ opacity: 0, scale: 1.08 }} animate={{ opacity: 0.32, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 1 }}
+            className="absolute inset-0 bg-cover bg-left-top blur-[6px]" style={{ backgroundImage: `url(${bgs[i]})` }}
+          />
+        </AnimatePresence>
+        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/30" />
+        <div className="hero-grid absolute inset-0 opacity-60" />
+
+        <p className="mono absolute left-6 top-28 text-[.78rem] tracking-[.2em] text-white/70 md:left-[4.5rem]">E/03 — MY EXPERTISE</p>
+
+        <div className="relative flex h-full items-center px-6 md:px-[4.5rem]">
+          <AnimatePresence mode="wait">
+            <motion.article key={i} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -30 }} transition={{ duration: 0.5 }} className="max-w-2xl">
+              <p className="mono text-sm tracking-[.2em] text-blade">EXPERTISE · {String(i + 1).padStart(2, '0')} / {String(services.length).padStart(2, '0')}</p>
+              <h2 className="display mt-4 text-[clamp(2.4rem,5.2vw,5rem)] font-light leading-[1.02] text-white">{s.title}</h2>
+              <p className="mt-6 text-[clamp(1rem,1.3vw,1.25rem)] font-light leading-[1.85] text-white/90">{s.text}</p>
+              <div className="mt-6 flex flex-wrap gap-2">{tags[i].map((t) => <span key={t} className="tag">{t}</span>)}</div>
+            </motion.article>
+          </AnimatePresence>
+        </div>
+
+        <div className="absolute bottom-10 left-6 right-6 flex items-center gap-6 md:left-[4.5rem] md:right-[4.5rem]">
+          <p className="mono text-sm text-white"><span>{String(i + 1).padStart(2, '0')}</span> <span className="text-white/45">/ {String(services.length).padStart(2, '0')}</span></p>
+          <div className="h-px flex-1 bg-white/15"><motion.div className="h-px origin-left bg-blade" style={{ scaleX: scrollYProgress }} /></div>
+          <p className="mono hidden text-xs tracking-[.2em] text-white/45 md:block">SCROLL</p>
+        </div>
       </div>
     </section>
   )
