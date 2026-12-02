@@ -11,6 +11,9 @@ export const profile = {
   role: 'Software Developer',
   location: 'India',
   email: 'buildbymeet@gmail.com',
+  phone: '+91 74057 50938',
+  phoneHref: 'tel:+917405750938',
+  website: 'https://meet-portfolio.buildbymeet.workers.dev/',
   github: 'https://github.com/buildbymeet',
   linkedin: '', // PLACEHOLDER: e.g. 'https://www.linkedin.com/in/yourname' (hidden while empty)
   instagram: '', // PLACEHOLDER: e.g. 'https://instagram.com/buildbymeet' (hidden while empty)
@@ -21,6 +24,7 @@ export const profile = {
     'Java & Spring Boot Engineer',
     'React Frontend Builder',
     'ERP & Billing Specialist',
+    'Flutter App Developer',
     'Software for Any Business',
   ],
 }
@@ -33,8 +37,8 @@ export const services = [
   },
   {
     icon: 'code',
-    title: 'Web Apps & Dashboards',
-    text: 'Fast, secure web applications with React frontends, Spring Boot APIs, JWT login, roles and live reports.',
+    title: 'Web & Mobile Apps',
+    text: 'Web apps with React and Spring Boot APIs, and Android and iPhone apps with Flutter and Firebase. Logins, roles and live reports included.',
   },
   {
     icon: 'phone',
@@ -58,6 +62,7 @@ export const stackRow2 = [
   ['Docker', 'docker'], ['Git', 'git'], ['GitHub', 'github'], ['Maven', 'apachemaven'],
   ['Flyway', 'flyway'], ['npm', 'npm'], ['Node.js', 'nodedotjs'], ['Nginx', 'nginx'],
   ['MySQL', 'mysql'], ['Figma', 'figma'],
+  ['Flutter', 'flutter'], ['Dart', 'dart'], ['Firebase', 'firebase'], ['GitHub Actions', 'githubactions'],
 ]
 
 export const skillGroups = [
@@ -69,7 +74,8 @@ export const skillGroups = [
     ],
   },
   { title: 'Technology', items: ['Java 17', 'Spring Boot 3', 'Spring Security (JWT)', 'JPA / Hibernate', 'React 18', 'Tailwind CSS', 'Vite'] },
-  { title: 'Data & Tools', items: ['PostgreSQL', 'Redis caching', 'Flyway migrations', 'Docker Compose', 'Git & GitHub', 'Maven', 'npm'] },
+  { title: 'Mobile', items: ['Flutter 3', 'Dart 3', 'Firebase Auth', 'Cloud Firestore', 'Android & iOS builds'] },
+  { title: 'Data & Tools', items: ['PostgreSQL', 'Redis caching', 'Flyway migrations', 'Docker Compose', 'Git & GitHub', 'GitHub Actions CI'] },
 ]
 
 // Jay Jewellers ERP is a real project. Others are PLACEHOLDERS: replace with your own work.
@@ -80,12 +86,18 @@ export const projects = [
     tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker'], image: './demo/shots/dashboard.png', demo: './jewellery-erp.html', link: 'https://github.com/buildbymeet',
   },
   {
-    no: '02', category: 'Billing · Small Business', title: 'Quick Bill POS',
+    no: '02', category: 'Mobile App · Attendance · HR', title: 'Attendance App',
+    text: 'Selfie and GPS attendance for teams. Staff check in and out from their phone, request leave or corrections, and an admin approves them, runs reports and exports to CSV, Excel or PDF.',
+    tags: ['Flutter', 'Dart', 'Firebase Auth', 'Cloud Firestore', 'Android', 'iOS', 'Node.js', 'GitHub Actions'],
+    image: './projects/attendance.svg', link: 'https://github.com/buildbymeet/Attendance-App',
+  },
+  {
+    no: '03', category: 'Billing · Small Business', title: 'Quick Bill POS',
     text: 'PLACEHOLDER: A lightweight billing and inventory app for shops, with barcode scanning and printable invoices.',
     tags: ['React', 'Spring Boot', 'PostgreSQL'], image: './projects/p2.svg', link: '#',
   },
   {
-    no: '03', category: 'Website · Service Business', title: 'Business Website Kit',
+    no: '04', category: 'Website · Service Business', title: 'Business Website Kit',
     text: 'PLACEHOLDER: A fast, SEO-ready website template for clinics, salons and local services with enquiry forms.',
     tags: ['React', 'Tailwind', 'SEO'], image: './projects/p3.svg', link: '#',
   },
@@ -101,21 +113,22 @@ export const education = [
   { place: 'Self-learning', role: 'Java, Spring Boot, React, PostgreSQL', date: 'Ongoing', text: 'Building real projects, reading docs and shipping software end to end.' },
 ]
 
-// Numbers shown in the stats grid. Counted from this repo; edit freely.
+// Numbers shown in the stats grid. All counted from the two real repos; edit freely.
 export const stats = [
-  { n: 28, suffix: '', label: 'Database tables in the flagship ERP' },
-  { n: 7, suffix: '', label: 'Working screens in the live demo' },
-  { n: 20, suffix: '+', label: 'Tools and technologies in my stack' },
-  { n: 100, suffix: '%', label: 'Built end to end: API, UI and deploy' },
+  { n: 2, suffix: '', label: 'Real products built end to end' },
+  { n: 28, suffix: '', label: 'Database tables in the jewellery ERP' },
+  { n: 8, suffix: '', label: 'Report types in the attendance app' },
+  { n: 20, suffix: '+', label: 'Languages, frameworks and tools I use' },
 ]
 
 export const manifest =
-  'I build the software that runs a business: billing, stock, accounts and dashboards, from the Spring Boot API to the React screen your team uses every day.'
+  'I write software that businesses run on every day: billing, stock, attendance and reports. I do the server, the database and the screens myself, so nothing gets lost between people.'
 
 export const socials = () =>
   [
     ['GitHub', profile.github],
     ['LinkedIn', profile.linkedin],
     ['Instagram', profile.instagram],
+    ['Website', profile.website],
     ['Email', `mailto:${profile.email}`],
   ].filter(([, href]) => href)

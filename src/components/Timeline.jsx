@@ -14,7 +14,7 @@ function Group({ n, title, items, track }) {
           <Reveal key={it.place + it.role}>
             <li className="j-row" tabIndex={0}>
               <div className="grid gap-1 py-6 md:grid-cols-[7fr_3fr_2fr] md:items-baseline md:gap-6">
-                <h4 className="j-title text-2xl md:text-3xl">{it.role}</h4>
+                <h4 className="j-title text-2xl font-medium md:text-3xl">{it.role}</h4>
                 <p className="text-white/55">{it.place}</p>
                 <p className="mono flex items-center gap-2 text-sm text-blade md:justify-end">
                   {it.live && <i className="live-dot" aria-hidden />}{it.date}
@@ -34,8 +34,8 @@ export default function Timeline() {
   return (
     <section id="journey" className="glass-sec border-t border-white/10 px-6 py-24 md:px-[4.5rem] md:py-36">
       <div className="grid gap-y-6 md:grid-cols-12 md:gap-x-6">
-        <Reveal className="md:col-span-4"><p className="mono text-sm tracking-[.2em] text-blade">CV/06</p></Reveal>
-        <Reveal className="md:col-span-8"><h2 className="display text-[clamp(2.5rem,7vw,7rem)] leading-[.95] text-white">My digital<br />journey</h2></Reveal>
+        <Reveal className="md:col-span-4"><p className="mono text-sm text-blade">06 / Journey</p></Reveal>
+        <Reveal className="md:col-span-8"><h2 className="display text-[clamp(2.5rem,6.4vw,5.8rem)] leading-[1] text-white">How I got here</h2></Reveal>
       </div>
 
       <div className="relative mt-16">

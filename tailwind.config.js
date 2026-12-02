@@ -10,8 +10,9 @@ export default {
         gold: '#ffc861', // warm secondary (nod to the jewellery ERP)
       },
       fontFamily: {
-        display: ['Outfit', 'sans-serif'],
-        body: ['Outfit', 'sans-serif'],
+        display: ['"Bricolage Grotesque"', 'sans-serif'],
+        body: ['"Bricolage Grotesque"', 'sans-serif'],
+        serif: ['"Instrument Serif"', 'serif'],
         mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
         jp: ['"IBM Plex Mono"', 'monospace'],
       },

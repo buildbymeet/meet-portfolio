@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 
-const LINE = 'Building reliable software for real businesses'
+const LINE = 'Loading portfolio'
 
 export default function Loader({ onDone }) {
   const [n, setN] = useState(0)
@@ -45,7 +45,7 @@ export default function Loader({ onDone }) {
               <motion.line key={i} x1={300 + i * 60} y1="800" x2={420 + i * 60} y2="680" stroke="#fff" strokeOpacity=".22" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1, delay: 0.5 + i * 0.05 }} />
             ))}
           </svg>
-          <p className="mono absolute left-6 top-6 text-[.7rem] tracking-[.4em] text-white/55 md:left-[4.5rem] md:top-9">MEET DODIYA / BUILDBYMEET</p>
+          <p className="mono absolute left-6 top-6 text-[.7rem] tracking-[.4em] text-white/55 md:left-[4.5rem] md:top-9">Meet Dodiya, BuildByMeet</p>
           <p className="mono absolute right-6 top-6 text-[.7rem] tracking-[.3em] text-blade md:right-[4.5rem] md:top-9">{String(n).padStart(3, '0')}%</p>
           <p className="mono absolute inset-x-6 bottom-[14%] h-5 text-center text-sm tracking-[.04em] text-white/90">
             {typed}<span className="caret text-blade">_</span>

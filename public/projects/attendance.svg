@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="Attendance app illustration">
+  <rect width="1280" height="800" fill="#0a1210"/>
+  <g stroke="#ffffff" stroke-opacity=".06">
+    <path d="M0 100h1280M0 200h1280M0 300h1280M0 400h1280M0 500h1280M0 600h1280M0 700h1280"/>
+    <path d="M160 0v800M320 0v800M480 0v800M640 0v800M800 0v800M960 0v800M1120 0v800"/>
+  </g>
+  <!-- phone -->
+  <rect x="470" y="70" width="340" height="660" rx="44" fill="#050908" stroke="#3cf2b5" stroke-width="3"/>
+  <rect x="590" y="90" width="100" height="14" rx="7" fill="#1b2a25"/>
+  <circle cx="640" cy="260" r="86" fill="none" stroke="#3cf2b5" stroke-width="3" stroke-dasharray="6 10"/>
+  <circle cx="640" cy="236" r="30" fill="#1b2a25"/>
+  <path d="M582 316c6-34 30-46 58-46s52 12 58 46z" fill="#1b2a25"/>
+  <text x="640" y="400" text-anchor="middle" font-family="monospace" font-size="22" fill="#ffffff" fill-opacity=".6">selfie + GPS</text>
+  <rect x="510" y="440" width="260" height="64" rx="32" fill="#3cf2b5"/>
+  <text x="640" y="481" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="24" fill="#04100b">Check in</text>
+  <rect x="510" y="530" width="260" height="70" rx="14" fill="#0f1c18" stroke="#ffffff" stroke-opacity=".12"/>
+  <g transform="translate(540 565)"><path d="M0-14a14 14 0 0 1 14 14c0 14-14 24-14 24S-14 14-14 0a14 14 0 0 1 14-14z" fill="#ffc861"/><circle r="5" fill="#0f1c18"/></g>
+  <rect x="574" y="552" width="140" height="10" rx="5" fill="#ffffff" fill-opacity=".35"/>
+  <rect x="574" y="574" width="96" height="8" rx="4" fill="#ffffff" fill-opacity=".18"/>
+  <rect x="510" y="620" width="120" height="60" rx="14" fill="#0f1c18" stroke="#ffffff" stroke-opacity=".12"/>
+  <rect x="650" y="620" width="120" height="60" rx="14" fill="#0f1c18" stroke="#ffffff" stroke-opacity=".12"/>
+  <!-- admin approval card -->
+  <rect x="860" y="250" width="320" height="170" rx="18" fill="#0f1c18" stroke="#ffffff" stroke-opacity=".16"/>
+  <text x="884" y="292" font-family="monospace" font-size="18" fill="#3cf2b5">approvals</text>
+  <rect x="884" y="312" width="200" height="12" rx="6" fill="#ffffff" fill-opacity=".4"/>
+  <rect x="884" y="336" width="150" height="10" rx="5" fill="#ffffff" fill-opacity=".2"/>
+  <rect x="884" y="366" width="96" height="34" rx="17" fill="#3cf2b5"/>
+  <text x="932" y="390" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#04100b">Approve</text>
+  <!-- report card -->
+  <rect x="100" y="330" width="320" height="200" rx="18" fill="#0f1c18" stroke="#ffffff" stroke-opacity=".16"/>
+  <text x="124" y="372" font-family="monospace" font-size="18" fill="#ffc861">reports</text>
+  <g fill="#3cf2b5"><rect x="130" y="450" width="26" height="50"/><rect x="170" y="420" width="26" height="80"/><rect x="210" y="435" width="26" height="65"/><rect x="250" y="400" width="26" height="100"/><rect x="290" y="440" width="26" height="60"/><rect x="330" y="410" width="26" height="90"/></g>
+  <path d="M110 500h300" stroke="#ffffff" stroke-opacity=".3"/>
+</svg>
