@@ -5,7 +5,7 @@ export default function Contact() {
   const others = socials().filter(([l]) => l !== 'Email')
   return (
     <section id="contact" className="relative overflow-hidden border-t border-white/10 px-6 pb-8 pt-24 md:px-[4.5rem] md:pt-36">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_110%,rgba(60,242,181,.16),transparent_60%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_110%,rgba(198,167,94,.16),transparent_60%)]" />
       <div className="relative">
         <Reveal><p className="mono text-sm text-gold">07 / Contact</p></Reveal>
         <Reveal delay={0.1}>

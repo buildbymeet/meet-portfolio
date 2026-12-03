@@ -41,11 +41,11 @@ export default function Hero({ ready }) {
     <section id="top" className="relative flex min-h-screen flex-col justify-between overflow-hidden px-6 pb-8 pt-28 md:px-[4.5rem] md:pt-[8.5rem]">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="hero-grid absolute inset-0" />
-        <div className="aurora -left-[8%] top-[8%] h-[42vw] w-[42vw] bg-emerald-500" style={{ animation: 'drift1 20s ease-in-out infinite' }} />
-        <div className="aurora -right-[6%] top-[28%] h-[34vw] w-[34vw] bg-amber-400" style={{ animation: 'drift2 24s ease-in-out infinite', opacity: 0.16 }} />
+        <div className="aurora -left-[8%] top-[8%] h-[42vw] w-[42vw] bg-[#C6A75E]" style={{ animation: 'drift1 20s ease-in-out infinite' }} />
+        <div className="aurora -right-[6%] top-[28%] h-[34vw] w-[34vw] bg-[#E8DCC8]" style={{ animation: 'drift2 24s ease-in-out infinite', opacity: 0.16 }} />
         <div className="absolute right-[-12%] top-[18%] hidden opacity-60 md:block">
-          <div className="orbit h-[46rem] w-[46rem] rounded-full border border-white/[0.08]"><span className="absolute -top-1.5 left-1/2 h-3 w-3 rounded-full bg-blade shadow-[0_0_22px_#3cf2b5]" /></div>
-          <div className="orbit-rev absolute inset-16 rounded-full border border-dashed border-white/[0.09]"><span className="absolute -bottom-1.5 left-1/2 h-3 w-3 rounded-full bg-gold shadow-[0_0_22px_#ffc861]" /></div>
+          <div className="orbit h-[46rem] w-[46rem] rounded-full border border-white/[0.08]"><span className="absolute -top-1.5 left-1/2 h-3 w-3 rounded-full bg-blade shadow-[0_0_22px_#C6A75E]" /></div>
+          <div className="orbit-rev absolute inset-16 rounded-full border border-dashed border-white/[0.09]"><span className="absolute -bottom-1.5 left-1/2 h-3 w-3 rounded-full bg-gold shadow-[0_0_22px_#E8DCC8]" /></div>
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-ink" />
       </div>

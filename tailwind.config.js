@@ -4,10 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#050908',
-        panel: '#0a1210',
-        blade: '#3cf2b5', // mint: primary accent
-        gold: '#ffc861', // warm secondary (nod to the jewellery ERP)
+        ink: '#1F2A44', // navy
+        panel: '#18213A',
+        blade: '#C6A75E', // soft gold: primary accent
+        gold: '#E8DCC8', // warm beige: secondary / text
+        white: '#E8DCC8', // every text-white/border-white becomes warm beige
       },
       fontFamily: {
         display: ['"Bricolage Grotesque"', 'sans-serif'],
