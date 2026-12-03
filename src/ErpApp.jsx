@@ -48,22 +48,22 @@ export default function ErpApp() {
         <nav className="glass mx-auto flex max-w-6xl items-center justify-between rounded-full px-5 py-3">
           <a href="./index.html" className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-zinc-300 transition hover:text-white"><ArrowLeft size={16} /> Portfolio</a>
           <span className="hidden font-display text-sm font-extrabold tracking-wide text-white sm:block">BUILDBYMEET</span>
-          <a href={`mailto:${profile.email}`} className="rounded-full bg-gradient-to-r from-emerald-300 to-amber-300 px-4 py-2 text-xs font-bold uppercase tracking-widest text-ink">Get a demo</a>
+          <a href={`mailto:${profile.email}`} className="rounded-full bg-gradient-to-r from-[#C6A75E] to-[#E8DCC8] px-4 py-2 text-xs font-bold uppercase tracking-widest text-ink">Get a demo</a>
         </nav>
       </header>
 
       {/* hero */}
       <section className="relative overflow-hidden px-5 pb-20 pt-36 md:pt-44">
         <div aria-hidden className="pointer-events-none absolute inset-0">
-          <div className="aurora -left-[10%] top-0 h-[40vw] w-[40vw] bg-emerald-500" style={{ animation: 'drift1 18s ease-in-out infinite' }} />
-          <div className="aurora -right-[8%] top-[10%] h-[36vw] w-[36vw] bg-teal-700" style={{ animation: 'drift2 22s ease-in-out infinite' }} />
-          <div className="aurora left-[35%] top-[30%] h-[28vw] w-[28vw] bg-amber-400" style={{ animation: 'drift3 26s ease-in-out infinite', opacity: 0.18 }} />
+          <div className="aurora -left-[10%] top-0 h-[40vw] w-[40vw] bg-[#C6A75E]" style={{ animation: 'drift1 18s ease-in-out infinite' }} />
+          <div className="aurora -right-[8%] top-[10%] h-[36vw] w-[36vw] bg-[#2C3A5C]" style={{ animation: 'drift2 22s ease-in-out infinite' }} />
+          <div className="aurora left-[35%] top-[30%] h-[28vw] w-[28vw] bg-[#E8DCC8]" style={{ animation: 'drift3 26s ease-in-out infinite', opacity: 0.18 }} />
           <div className="hero-grid absolute inset-0" />
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-ink" />
         </div>
         <div className="relative mx-auto max-w-6xl text-center">
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="glass mx-auto mb-8 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs uppercase tracking-[0.25em] text-zinc-300">
-            <Gem size={14} className="text-amber-300" /> Software for jewellery shops
+            <Gem size={14} className="text-[#E8DCC8]" /> Software for jewellery shops
           </motion.p>
           <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1, duration: 0.8 }}
             className="font-display text-5xl font-extrabold uppercase leading-[0.95] text-white md:text-8xl">
@@ -73,8 +73,8 @@ export default function ErpApp() {
             Daily gold and silver rates, barcode stock, GST invoices, customers, purchases and payments. One fast, secure ERP made for how jewellers really work.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="mt-10 flex flex-wrap justify-center gap-4">
-            <a href="#demo" className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-300 to-amber-300 px-7 py-4 text-sm font-bold uppercase tracking-widest text-ink transition hover:gap-4">Watch the demo <ArrowUpRight size={18} /></a>
-            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20demo`} className="glass inline-flex items-center rounded-full px-7 py-4 text-sm font-semibold uppercase tracking-widest text-white transition hover:border-emerald-300/60">Book a free walkthrough</a>
+            <a href="#demo" className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C6A75E] to-[#E8DCC8] px-7 py-4 text-sm font-bold uppercase tracking-widest text-ink transition hover:gap-4">Watch the demo <ArrowUpRight size={18} /></a>
+            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20demo`} className="glass inline-flex items-center rounded-full px-7 py-4 text-sm font-semibold uppercase tracking-widest text-white transition hover:border-[#C6A75E]/60">Book a free walkthrough</a>
           </motion.div>
         </div>
       </section>
@@ -82,7 +82,7 @@ export default function ErpApp() {
       {/* video */}
       <section id="demo" className="relative mx-auto max-w-5xl px-5 pb-28">
         <Reveal>
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-emerald-300/20 to-amber-300/20 p-2 shadow-[0_0_80px_rgba(60,242,181,.18)]">
+          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-[#C6A75E]/20 to-[#E8DCC8]/20 p-2 shadow-[0_0_80px_rgba(198,167,94,.18)]">
             <video className="w-full rounded-xl bg-black" controls playsInline preload="metadata" poster="./demo/shots/dashboard.png">
               <source src="./demo/jewellery-erp-demo.webm" type="video/webm" />
               Your browser can't play this video.
@@ -108,7 +108,7 @@ export default function ErpApp() {
           {features.map(({ icon: Icon, title, text }, i) => (
             <Reveal key={title} delay={(i % 4) * 0.08}>
               <Glass className="h-full p-6">
-                <span className="mb-5 grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-emerald-300 transition group-hover:bg-emerald-300 group-hover:text-ink"><Icon size={20} /></span>
+                <span className="mb-5 grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-[#C6A75E] transition group-hover:bg-[#C6A75E] group-hover:text-ink"><Icon size={20} /></span>
                 <h3 className="mb-2 font-display text-lg font-extrabold uppercase text-white">{title}</h3>
                 <p className="text-sm leading-relaxed text-zinc-400">{text}</p>
               </Glass>
@@ -134,7 +134,7 @@ export default function ErpApp() {
       {/* tech */}
       <section className="mx-auto max-w-4xl px-5 pb-28 text-center">
         <Reveal>
-          <p className="mb-4 flex items-center justify-center gap-2 text-xs uppercase tracking-[0.3em] text-emerald-300"><BadgeCheck size={16} /> Built to last</p>
+          <p className="mb-4 flex items-center justify-center gap-2 text-xs uppercase tracking-[0.3em] text-[#C6A75E]"><BadgeCheck size={16} /> Built to last</p>
           <h2 className="mb-8 font-display text-3xl font-extrabold uppercase text-white md:text-5xl">Modern, proven technology</h2>
           <ul className="flex flex-wrap justify-center gap-3">
             {stack.map((t) => <li key={t} className="glass rounded-full px-5 py-2 text-sm text-zinc-200">{t}</li>)}
@@ -149,11 +149,11 @@ export default function ErpApp() {
           <Reveal>
             <h2 className="font-display text-4xl font-extrabold uppercase leading-[0.95] text-white md:text-7xl">Want this for <span className="grad-text">your shop?</span></h2>
             <p className="mx-auto mt-6 max-w-xl text-zinc-400">I customise the ERP to your workflow and also build billing, inventory and web software for other kinds of business.</p>
-            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20enquiry`} className="mt-10 inline-flex items-center gap-3 break-all rounded-full bg-gradient-to-r from-emerald-300 to-amber-300 px-8 py-4 text-sm font-bold uppercase tracking-widest text-ink transition hover:shadow-[0_0_40px_rgba(60,242,181,.45)]">{profile.email}</a>
+            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20enquiry`} className="mt-10 inline-flex items-center gap-3 break-all rounded-full bg-gradient-to-r from-[#C6A75E] to-[#E8DCC8] px-8 py-4 text-sm font-bold uppercase tracking-widest text-ink transition hover:shadow-[0_0_40px_rgba(198,167,94,.45)]">{profile.email}</a>
           </Reveal>
           <footer className="mt-24 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-8 text-xs uppercase tracking-[0.25em] text-zinc-500 md:flex-row">
             <span>© {new Date().getFullYear()} {profile.brand}</span>
-            <a href="./index.html" className="text-emerald-300 hover:text-white">Back to portfolio</a>
+            <a href="./index.html" className="text-[#C6A75E] hover:text-white">Back to portfolio</a>
             <span>{profile.name}</span>
           </footer>
         </div>

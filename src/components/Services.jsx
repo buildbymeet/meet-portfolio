@@ -21,7 +21,7 @@ export default function Services() {
 
   return (
     <section id="expertise" ref={ref} style={{ height: `${services.length * 100 + 40}vh` }} className="relative">
-      <div className="sticky top-0 h-screen overflow-hidden bg-[#030706]">
+      <div className="sticky top-0 h-screen overflow-hidden bg-[#151D33]">
         <AnimatePresence>
           <motion.div
             key={i} initial={{ opacity: 0, scale: 1.08 }} animate={{ opacity: 0.32, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 1 }}
