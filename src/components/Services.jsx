@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-
 import { services } from '../data.js'
 
 // background shot per service (real screens from the demo)
-const bgs = ['./demo/shots/dashboard.png', './demo/shots/sales.png', './demo/shots/stock.png', './demo/shots/invoice.png']
+const bgs = ['./demo/shots-v2/dashboard.png', './demo/shots-v2/sales.png', './demo/shots-v2/stock.png', './demo/shots-v2/invoice.png']
 const tags = [
   ['Inventory', 'Sales & Purchase', 'GST Billing', 'Ledgers'],
   ['React', 'Spring Boot', 'Flutter', 'Firebase'],
