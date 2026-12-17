@@ -44,7 +44,7 @@ export default function Timeline() {
           {Array.from({ length: 49 }).map((_, i) => <i key={i} className={`absolute bottom-0 w-px bg-white/30 ${i % 12 === 0 ? 'h-3' : 'h-1.5'}`} style={{ left: `${(i / 48) * 100}%` }} />)}
         </div>
         <Group n="01" title="Experience" items={experience} track />
-        <Group n="02" title="Education" items={education} />
+        {education.length > 0 && <Group n="02" title="Education" items={education} />}
       </div>
     </section>
   )
