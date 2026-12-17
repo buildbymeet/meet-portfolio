@@ -71,9 +71,9 @@ export default function Nav() {
                 </div>
                 <p className="mono mt-10 text-sm text-white/35">©{new Date().getFullYear()} {profile.name} / {profile.brand}</p>
               </div>
-              <div className="px-box relative hidden aspect-[900/1100] max-h-[70vh] justify-self-center bg-black md:block">
+              <div className="px-box relative hidden aspect-[900/1100] max-h-[70vh] justify-self-center bg-panel md:block">
                 <img src="./demo/shots/dashboard.png" alt="" className="h-full w-full object-cover object-left-top opacity-80" />
-                <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 to-transparent p-5 pt-16 text-xl leading-tight">Jay Jewellers ERP, one of my live projects</p>
+                <p className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink to-transparent p-5 pt-16 text-xl leading-tight text-white">Jay Jewellers ERP, one of my live projects</p>
               </div>
             </div>
           </motion.div>

@@ -4,11 +4,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#1F2A44', // navy
-        panel: '#18213A',
-        blade: '#C6A75E', // soft gold: primary accent
-        gold: '#E8DCC8', // warm beige: secondary / text
-        white: '#E8DCC8', // every text-white/border-white becomes warm beige
+        // light "paper and ink" theme. Names are kept from the old dark theme so every component re-colours at once.
+        ink: '#F4EFE6', // page background (paper)
+        panel: '#EAE3D5', // slightly darker paper
+        blade: '#B5482A', // brick red accent
+        gold: '#5F6F3F', // muted olive for small labels
+        white: '#1C1A17', // every text-white / border-white / bg-white tint becomes ink
+        zinc: { 100: '#2A2722', 200: '#3A362F', 300: '#4A453D', 400: '#645E53', 500: '#7A7468' },
       },
       fontFamily: {
         display: ['"Bricolage Grotesque"', 'sans-serif'],

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { projects } from '../data.js'
+import { profile, projects } from '../data.js'
 import { Reveal } from './ui.jsx'
 
 export default function Projects() {
@@ -27,7 +27,7 @@ export default function Projects() {
         </ul>
 
         <div>
-          <div className="px-box relative aspect-[1280/800] bg-black">
+          <div className="px-box relative aspect-[1280/800] bg-panel">
             <AnimatePresence mode="wait">
               <motion.img
                 key={p.image} src={p.image} alt={`${p.title} preview`} loading="lazy"
@@ -47,8 +47,9 @@ export default function Projects() {
             <div className="mt-6 flex flex-wrap gap-2">{p.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a href={p.demo || p.link} className="pill solid">{p.demo ? 'Watch demo' : 'See the code'} ↗</a>
-            {p.demo && p.link && p.link !== '#' && <a href={p.link} target="_blank" rel="noreferrer" className="pill">GitHub ↗</a>}
+            {p.demo
+              ? <a href={p.demo} className="pill solid">Watch demo ↗</a>
+              : <a href={`mailto:${profile.email}?subject=${encodeURIComponent('Walkthrough of ' + p.title)}`} className="pill solid">Ask for a walkthrough ↗</a>}
           </div>
         </motion.div>
       </AnimatePresence>

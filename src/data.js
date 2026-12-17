@@ -14,7 +14,7 @@ export const profile = {
   phone: '+91 74057 50938',
   phoneHref: 'tel:+917405750938',
   website: 'https://meet-portfolio.buildbymeet.workers.dev/',
-  github: 'https://github.com/buildbymeet',
+  github: '', // intentionally not linked on the site
   linkedin: '', // PLACEHOLDER: e.g. 'https://www.linkedin.com/in/yourname' (hidden while empty)
   instagram: '', // PLACEHOLDER: e.g. 'https://instagram.com/buildbymeet' (hidden while empty)
   // Replace these two files in /public/avatars with your own images (keep names, or change here)
@@ -83,13 +83,13 @@ export const projects = [
   {
     no: '01', category: 'ERP · Retail · Jewellery', title: 'Jay Jewellers ERP',
     text: 'Full retail ERP for a jewellery business: items, barcodes, stock, daily metal rates, purchase, sales invoices, payments and ledgers.',
-    tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker'], image: './demo/shots/dashboard.png', demo: './jewellery-erp.html', link: 'https://github.com/buildbymeet',
+    tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker'], image: './demo/shots/dashboard.png', demo: './jewellery-erp.html', link: '',
   },
   {
     no: '02', category: 'Mobile App · Attendance · HR', title: 'Attendance App',
     text: 'Selfie and GPS attendance for teams. Staff check in and out from their phone, request leave or corrections, and an admin approves them, runs reports and exports to CSV, Excel or PDF.',
     tags: ['Flutter', 'Dart', 'Firebase Auth', 'Cloud Firestore', 'Android', 'iOS', 'Node.js', 'GitHub Actions'],
-    image: './projects/attendance.svg', link: 'https://github.com/buildbymeet/Attendance-App',
+    image: './projects/attendance.svg', link: '',
   },
   {
     no: '03', category: 'Billing · Small Business', title: 'Quick Bill POS',
@@ -126,7 +126,6 @@ export const manifest =
 
 export const socials = () =>
   [
-    ['GitHub', profile.github],
     ['LinkedIn', profile.linkedin],
     ['Instagram', profile.instagram],
     ['Website', profile.website],

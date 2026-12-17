@@ -29,7 +29,7 @@ export default function Cursor() {
       <motion.div
         style={{ x: rx, y: ry }}
         animate={{ scale: big ? 1.9 : 1 }}
-        className="pointer-events-none fixed left-0 top-0 z-[90] -ml-5 -mt-5 h-10 w-10 rounded-full border border-white/70 mix-blend-difference"
+        className="pointer-events-none fixed left-0 top-0 z-[90] -ml-5 -mt-5 h-10 w-10 rounded-full border border-white/70"
       />
     </>
   )

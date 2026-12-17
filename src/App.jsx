@@ -34,12 +34,10 @@ export default function App() {
   }, [loaded])
 
   return (
-    <div className="grain">
+    <div>
       <Cursor />
       <Loader onDone={() => setLoaded(true)} />
       <motion.div style={{ scaleX: bar, background: 'var(--grad)' }} className="fixed left-0 top-0 z-[70] h-[3px] w-full origin-left" />
-      <div className="vig" />
-      <div className="spot" />
       <Hud />
       <Nav />
       <motion.main initial={{ opacity: 0 }} animate={{ opacity: loaded ? 1 : 0 }} transition={{ duration: 0.8 }}>
