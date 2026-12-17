@@ -56,9 +56,9 @@ export default function Hero({ ready }) {
       </div>
 
       <div className="my-10">
-        <h1 className="display text-[clamp(4.6rem,24vw,16rem)] leading-[.88] text-white md:text-[clamp(4.6rem,17vw,16rem)]">
+        <h1 className="display text-[clamp(4.5rem,27vw,10rem)] leading-[1] text-white md:text-[clamp(4.5rem,15vw,11rem)]">
           <Line delay={0.25} ready={ready}>Meet</Line>
-          <Line delay={0.45} ready={ready} className="serif-i pl-[.04em] font-normal text-blade">Dodiya<span className="text-gold">.</span></Line>
+          <Line delay={0.45} ready={ready} className="serif-i pl-[.04em] pb-[.18em] text-blade">Dodiya<span className="text-gold">.</span></Line>
         </h1>
       </div>
 

@@ -5,18 +5,18 @@ export default function Contact() {
   const others = socials().filter(([l]) => l !== 'Email')
   return (
     <section id="contact" className="relative overflow-hidden border-t border-white/10 px-6 pb-8 pt-24 md:px-[4.5rem] md:pt-36">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_110%,rgba(181,72,42,.10),transparent_60%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_110%,rgba(255,90,20,.14),transparent_60%)]" />
       <div className="relative">
         <Reveal><p className="mono text-sm text-gold">07 / Contact</p></Reveal>
         <Reveal delay={0.1}>
-          <h2 className="display mt-8 text-[clamp(3rem,9.5vw,9rem)] leading-[.95] text-white">
+          <h2 className="display mt-8 text-[clamp(3rem,9vw,7.5rem)] leading-[.95] text-white">
             Got a project<br />in mind? <span className="serif-i text-blade">Let's talk.</span>
           </h2>
         </Reveal>
         <Reveal delay={0.2} className="mt-14 grid gap-10 md:grid-cols-[1.4fr_1fr] md:items-end">
           <div className="space-y-4">
-            <a href={`mailto:${profile.email}`} className="display block break-all text-[clamp(1.4rem,3.4vw,2.8rem)] text-white transition hover:text-blade">{profile.email}</a>
-            <a href={profile.phoneHref} className="display block text-[clamp(1.4rem,3.4vw,2.8rem)] text-white transition hover:text-blade">{profile.phone}</a>
+            <a href={`mailto:${profile.email}`} className="display normal-case block break-all text-[clamp(1.05rem,2vw,1.6rem)] text-white transition hover:text-blade">{profile.email}</a>
+            <a href={profile.phoneHref} className="display block text-[clamp(1.05rem,2vw,1.6rem)] text-white transition hover:text-blade">{profile.phone}</a>
             <p className="flex max-w-lg items-start gap-3 pt-2 text-white/60">
               <i className="live-dot mt-2 shrink-0" />
               Taking on new work: billing, ERP, attendance, web and mobile apps. Based in {profile.location}.

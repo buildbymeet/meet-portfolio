@@ -27,7 +27,7 @@ export default function Nav() {
     <>
       <header className="fixed inset-x-0 top-0 z-[46] flex items-center justify-between px-6 py-6 md:px-[4.5rem] md:py-9">
         <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-ink/80 to-transparent" />
-        <a href="#top" onClick={(e) => go(e, '#top')} className="display flex items-center gap-2 text-[1.7rem] font-semibold tracking-tight text-white" aria-label="Meet Dodiya, home">
+        <a href="#top" onClick={(e) => go(e, '#top')} className="display flex items-center gap-2 text-xl font-semibold tracking-tight text-white" aria-label="Meet Dodiya, home">
           <span className="grid h-7 w-7 place-items-center rounded-md border border-blade/70 font-mono text-[.7rem] text-blade">{'</>'}</span> MEET
         </a>
         <nav className="absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 items-center gap-10 md:flex" aria-label="Primary">
@@ -51,17 +51,17 @@ export default function Nav() {
           >
             <div className="mx-auto grid min-h-full max-w-[90rem] items-center gap-12 md:grid-cols-[1.1fr_1fr]">
               <div>
-                <ul className="flex flex-col gap-1 text-5xl md:text-7xl">
+                <ul className="flex flex-col gap-1 text-4xl md:text-6xl">
                   {sections.map(([h, l], i) => (
                     <motion.li key={h} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.05 + i * 0.05 }}>
                       <a href={h} onClick={(e) => go(e, h)} className="group flex items-baseline gap-4">
-                        <span className="mono text-base text-blade md:text-xl">/ {String(i + 1).padStart(2, '0')}</span>
+                        <span className="mono text-sm text-blade md:text-base">/ {String(i + 1).padStart(2, '0')}</span>
                         <span className="display font-medium transition-transform duration-300 group-hover:translate-x-4 group-hover:text-white">{l}</span>
                       </a>
                     </motion.li>
                   ))}
                 </ul>
-                <div className="mt-12 grid gap-2 text-xl md:text-2xl">
+                <div className="mt-12 grid gap-2 text-base md:text-lg">
                   <a href={`mailto:${profile.email}`} className="w-fit break-all hover:text-blade">{profile.email}</a>
                   <a href={profile.phoneHref} className="w-fit hover:text-blade">{profile.phone}</a>
                   <span className="text-white/60">{profile.location}</span>
