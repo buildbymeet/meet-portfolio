@@ -24,6 +24,7 @@ export const profile = {
     'Java & Spring Boot Engineer',
     'React Frontend Builder',
     'ERP & Billing Specialist',
+    'Shopify Developer',
     'Flutter App Developer',
     'Software for Any Business',
   ],
@@ -42,8 +43,8 @@ export const services = [
   },
   {
     icon: 'phone',
-    title: 'Websites & Landing Pages',
-    text: 'Responsive, SEO-friendly business websites that load quickly and turn visitors into customers.',
+    title: 'Websites & Shopify Stores',
+    text: 'Responsive, SEO-friendly business websites, plus Shopify store setup, development and day-to-day management, including linking the store to your ERP.',
   },
   {
     icon: 'gauge',
@@ -61,7 +62,7 @@ export const stackRow1 = [
 export const stackRow2 = [
   ['Docker', 'docker'], ['Git', 'git'], ['GitHub', 'github'], ['Maven', 'apachemaven'],
   ['Flyway', 'flyway'], ['npm', 'npm'], ['Node.js', 'nodedotjs'], ['Nginx', 'nginx'],
-  ['MySQL', 'mysql'], ['Figma', 'figma'],
+  ['MySQL', 'mysql'], ['Figma', 'figma'], ['Shopify', 'shopify'], ['GraphQL', 'graphql'], ['REST APIs', 'openapiinitiative'],
   ['Flutter', 'flutter'], ['Dart', 'dart'], ['Firebase', 'firebase'], ['GitHub Actions', 'githubactions'],
 ]
 
@@ -70,10 +71,10 @@ export const skillGroups = [
     title: 'What I build',
     items: [
       'ERP Systems', 'Billing & POS', 'Inventory Management', 'Sales & Purchase Modules', 'Accounting & Ledgers',
-      'Role-Based Access', 'Dashboards & Reports', 'Business Websites', 'REST APIs',
+      'Role-Based Access', 'Dashboards & Reports', 'Business Websites', 'Shopify Stores & Integration', 'REST APIs',
     ],
   },
-  { title: 'Technology', items: ['Java 17', 'Spring Boot 3', 'Spring Security (JWT)', 'JPA / Hibernate', 'React 18', 'Tailwind CSS', 'Vite'] },
+  { title: 'Technology', items: ['Java 17', 'Spring Boot 3', 'Spring Security (JWT)', 'JPA / Hibernate', 'React 18', 'Tailwind CSS', 'Vite', 'REST APIs', 'GraphQL', 'Shopify (Liquid, Admin API)'] },
   { title: 'Mobile', items: ['Flutter 3', 'Dart 3', 'Firebase Auth', 'Cloud Firestore', 'Android & iOS builds'] },
   { title: 'Data & Tools', items: ['PostgreSQL', 'Redis caching', 'Flyway migrations', 'Docker Compose', 'Git & GitHub', 'GitHub Actions CI'] },
 ]
@@ -82,24 +83,14 @@ export const skillGroups = [
 export const projects = [
   {
     no: '01', category: 'ERP · Retail · Jewellery', title: 'Jay Jewellers ERP',
-    text: 'Full retail ERP for a jewellery business: items, barcodes, stock, daily metal rates, purchase, sales invoices, payments and ledgers.',
-    tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker'], image: './demo/shots-v2/dashboard.png', demo: './jewellery-erp.html', link: '',
+    text: 'Full retail ERP for a jewellery business: items, barcodes, stock, daily metal rates, purchase, sales invoices, payments and ledgers. Connects to a Shopify store, so online and shop stock and sales stay in one place.',
+    tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker', 'Shopify'], image: './demo/shots-v2/dashboard.png', demo: './jewellery-erp.html', link: '',
   },
   {
     no: '02', category: 'Mobile App · Attendance · HR', title: 'Attendance App',
     text: 'Selfie and GPS attendance for teams. Staff check in and out from their phone, request leave or corrections, and an admin approves them, runs reports and exports to CSV, Excel or PDF.',
     tags: ['Flutter', 'Dart', 'Firebase Auth', 'Cloud Firestore', 'Android', 'iOS', 'Node.js', 'GitHub Actions'],
     image: './projects/attendance.svg', link: '',
-  },
-  {
-    no: '03', category: 'Billing · Small Business', title: 'Quick Bill POS',
-    text: 'PLACEHOLDER: A lightweight billing and inventory app for shops, with barcode scanning and printable invoices.',
-    tags: ['React', 'Spring Boot', 'PostgreSQL'], image: './projects/p2.svg', link: '#',
-  },
-  {
-    no: '04', category: 'Website · Service Business', title: 'Business Website Kit',
-    text: 'PLACEHOLDER: A fast, SEO-ready website template for clinics, salons and local services with enquiry forms.',
-    tags: ['React', 'Tailwind', 'SEO'], image: './projects/p3.svg', link: '#',
   },
 ]
 
@@ -122,7 +113,7 @@ export const stats = [
 ]
 
 export const manifest =
-  'I write software that businesses run on every day: billing, stock, attendance and reports. I do the server, the database and the screens myself, so nothing gets lost between people.'
+  'I write software that businesses run on every day: billing, stock, attendance and reports. I also manage and develop Shopify stores and connect them to the ERP. I do the server, the database and the screens myself, so nothing gets lost between people.'
 
 export const socials = () =>
   [
