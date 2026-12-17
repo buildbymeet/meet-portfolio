@@ -18,9 +18,10 @@ const features = [
 ]
 
 const shots = [
-  ['dashboard', 'Dashboard', "Today's sales, stock pieces and live gold rate."],
-  ['stock', 'Stock', 'Every piece with barcode, weights, purity and value.'],
-  ['sales', 'Sales invoices', 'Filter by date and customer, sort and export.'],
+  ['login', 'Sign in', 'Split-screen login with roles and a secure token.'],
+  ['dashboard', 'Dashboard', "Welcome banner with today's gold and silver rate, sales and stock at a glance."],
+  ['stock', 'Stock', 'Every piece with barcode, weights, purity, location and value.'],
+  ['sales', 'Sales invoices', 'All bills in one list. Filter by date or customer, then export.'],
   ['invoice', 'Invoice detail', 'Item lines with rate, labour and hallmark.'],
   ['invoice-payments', 'Totals and dues', 'Discount, GST, advance, payments and balance.'],
   ['customers', 'Customers', 'PAN, GST and loyalty points.'],
@@ -30,8 +31,8 @@ const stack = ['Java 17', 'Spring Boot 3', 'React 18', 'Tailwind CSS', 'PostgreS
 
 function BrowserFrame({ src, alt }) {
   return (
-    <div className="overflow-hidden rounded-xl border border-white/10 bg-panel shadow-2xl">
-      <div className="flex items-center gap-1.5 border-b border-white/10 bg-white/[0.04] px-4 py-2.5">
+    <div className="overflow-hidden rounded-xl border border-white/70 bg-[#FBF8F2] shadow-[4px_4px_0_rgba(28,26,23,.14)]">
+      <div className="flex items-center gap-1.5 border-b border-white/20 bg-panel px-4 py-2.5">
         <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" /><span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" /><span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
       </div>
       <img src={src} alt={alt} loading="lazy" className="w-full" />
@@ -41,40 +42,34 @@ function BrowserFrame({ src, alt }) {
 
 export default function ErpApp() {
   return (
-    <div className="grain">
+    <div>
       <Cursor />
 
       <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 md:px-8">
-        <nav className="glass mx-auto flex max-w-6xl items-center justify-between rounded-full px-5 py-3">
-          <a href="./index.html" className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-zinc-300 transition hover:text-white"><ArrowLeft size={16} /> Portfolio</a>
-          <span className="hidden font-display text-sm font-extrabold tracking-wide text-white sm:block">BUILDBYMEET</span>
-          <a href={`mailto:${profile.email}`} className="rounded-full bg-gradient-to-r from-[#C6A75E] to-[#E8DCC8] px-4 py-2 text-xs font-bold uppercase tracking-widest text-ink">Get a demo</a>
+        <nav className="glass mx-auto flex max-w-6xl items-center justify-between rounded-full bg-ink px-5 py-3">
+          <a href="./index.html" className="flex items-center gap-2 mono text-sm text-zinc-300 transition hover:text-[#B5482A]"><ArrowLeft size={16} /> Portfolio</a>
+          <span className="display hidden text-lg text-white sm:block">BuildByMeet</span>
+          <a href={`mailto:${profile.email}`} className="pill solid !py-2 !px-4 !text-sm">Get a demo</a>
         </nav>
       </header>
 
       {/* hero */}
       <section className="relative overflow-hidden px-5 pb-20 pt-36 md:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-0">
-          <div className="aurora -left-[10%] top-0 h-[40vw] w-[40vw] bg-[#C6A75E]" style={{ animation: 'drift1 18s ease-in-out infinite' }} />
-          <div className="aurora -right-[8%] top-[10%] h-[36vw] w-[36vw] bg-[#2C3A5C]" style={{ animation: 'drift2 22s ease-in-out infinite' }} />
-          <div className="aurora left-[35%] top-[30%] h-[28vw] w-[28vw] bg-[#E8DCC8]" style={{ animation: 'drift3 26s ease-in-out infinite', opacity: 0.18 }} />
-          <div className="hero-grid absolute inset-0" />
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-ink" />
-        </div>
+        <div aria-hidden className="pointer-events-none absolute inset-0"><div className="hero-grid absolute inset-0" /></div>
         <div className="relative mx-auto max-w-6xl text-center">
-          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="glass mx-auto mb-8 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs uppercase tracking-[0.25em] text-zinc-300">
-            <Gem size={14} className="text-[#E8DCC8]" /> Software for jewellery shops
+          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="mono mx-auto mb-8 inline-flex items-center gap-2 rounded-full border border-white/40 bg-[#FBF8F2] px-4 py-2 text-sm text-zinc-300">
+            <Gem size={14} className="text-[#B5482A]" /> Software for jewellery shops
           </motion.p>
           <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1, duration: 0.8 }}
-            className="font-display text-5xl font-extrabold uppercase leading-[0.95] text-white md:text-8xl">
-            Run your jewellery shop<br /><span className="grad-text">from one screen</span>
+            className="display text-5xl leading-[1] text-white md:text-8xl">
+            Billing, stock and rates<br />for <span className="serif-i text-[#B5482A]">jewellery shops.</span>
           </motion.h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mx-auto mt-8 max-w-2xl text-lg text-zinc-400">
-            Daily gold and silver rates, barcode stock, GST invoices, customers, purchases and payments. One fast, secure ERP made for how jewellers really work.
+            Jay Jewellers Retail ERP: daily gold and silver rates, barcode stock, GST invoices, customers, purchases and payments, built around how a jeweller actually works.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }} className="mt-10 flex flex-wrap justify-center gap-4">
-            <a href="#demo" className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#C6A75E] to-[#E8DCC8] px-7 py-4 text-sm font-bold uppercase tracking-widest text-ink transition hover:gap-4">Watch the demo <ArrowUpRight size={18} /></a>
-            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20demo`} className="glass inline-flex items-center rounded-full px-7 py-4 text-sm font-semibold uppercase tracking-widest text-white transition hover:border-[#C6A75E]/60">Book a free walkthrough</a>
+            <a href="#demo" className="pill solid">Watch the demo <ArrowUpRight size={18} /></a>
+            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20demo`} className="pill">Book a free walkthrough</a>
           </motion.div>
         </div>
       </section>
@@ -82,13 +77,13 @@ export default function ErpApp() {
       {/* video */}
       <section id="demo" className="relative mx-auto max-w-5xl px-5 pb-28">
         <Reveal>
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-b from-[#C6A75E]/20 to-[#E8DCC8]/20 p-2 shadow-[0_0_80px_rgba(198,167,94,.18)]">
-            <video className="w-full rounded-xl bg-black" controls playsInline preload="metadata" poster="./demo/shots/dashboard.png">
+          <div className="rounded-2xl border border-white/70 bg-[#FBF8F2] p-2 shadow-[5px_5px_0_rgba(28,26,23,.14)]">
+            <video className="w-full rounded-xl bg-panel" controls playsInline preload="metadata" poster="./demo/shots/dashboard.png">
               <source src="./demo/jewellery-erp-demo.webm" type="video/webm" />
               Your browser can't play this video.
             </video>
           </div>
-          <p className="mt-4 text-center text-xs text-zinc-500">Product demo recorded with sample data. All names and numbers shown are fictional.</p>
+          <p className="mt-4 text-center text-xs text-zinc-500">Walkthrough of the current design, recorded with sample data. All names and numbers shown are fictional.</p>
         </Reveal>
       </section>
 
@@ -96,7 +91,7 @@ export default function ErpApp() {
       <section className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-5 pb-28 md:grid-cols-4">
         {[['28', 'database tables'], ['11', 'ERP modules'], ['JWT', 'secured login'], ['1 day', 'rate setup, then automatic']].map(([n, l], i) => (
           <Reveal key={l} delay={i * 0.08}>
-            <Glass className="p-6 text-center"><p className="grad-text font-display text-4xl font-extrabold">{n}</p><p className="mt-2 text-xs uppercase tracking-[0.2em] text-zinc-400">{l}</p></Glass>
+            <Glass className="p-6 text-center"><p className="display text-4xl text-[#B5482A]">{n}</p><p className="mono mt-2 text-sm text-zinc-400">{l}</p></Glass>
           </Reveal>
         ))}
       </section>
@@ -108,8 +103,8 @@ export default function ErpApp() {
           {features.map(({ icon: Icon, title, text }, i) => (
             <Reveal key={title} delay={(i % 4) * 0.08}>
               <Glass className="h-full p-6">
-                <span className="mb-5 grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-[#C6A75E] transition group-hover:bg-[#C6A75E] group-hover:text-ink"><Icon size={20} /></span>
-                <h3 className="mb-2 font-display text-lg font-extrabold uppercase text-white">{title}</h3>
+                <span className="mb-5 grid h-11 w-11 place-items-center rounded-lg border border-white/40 text-[#B5482A] transition group-hover:bg-[#B5482A] group-hover:text-ink"><Icon size={20} /></span>
+                <h3 className="display mb-2 text-xl text-white">{title}</h3>
                 <p className="text-sm leading-relaxed text-zinc-400">{text}</p>
               </Glass>
             </Reveal>
@@ -124,7 +119,7 @@ export default function ErpApp() {
           {shots.map(([file, title, text], i) => (
             <Reveal key={file} delay={(i % 2) * 0.1}>
               <BrowserFrame src={`./demo/shots/${file}.png`} alt={`${title} screen of the jewellery ERP`} />
-              <h3 className="mt-5 font-display text-xl font-extrabold uppercase text-white">{title}</h3>
+              <h3 className="display mt-5 text-2xl text-white">{title}</h3>
               <p className="text-sm text-zinc-400">{text}</p>
             </Reveal>
           ))}
@@ -134,26 +129,27 @@ export default function ErpApp() {
       {/* tech */}
       <section className="mx-auto max-w-4xl px-5 pb-28 text-center">
         <Reveal>
-          <p className="mb-4 flex items-center justify-center gap-2 text-xs uppercase tracking-[0.3em] text-[#C6A75E]"><BadgeCheck size={16} /> Built to last</p>
-          <h2 className="mb-8 font-display text-3xl font-extrabold uppercase text-white md:text-5xl">Modern, proven technology</h2>
+          <p className="mono mb-4 flex items-center justify-center gap-2 text-sm text-[#B5482A]"><BadgeCheck size={16} /> Built to last</p>
+          <h2 className="display mb-8 text-3xl text-white md:text-5xl">Proven, boring technology</h2>
           <ul className="flex flex-wrap justify-center gap-3">
-            {stack.map((t) => <li key={t} className="glass rounded-full px-5 py-2 text-sm text-zinc-200">{t}</li>)}
+            {stack.map((t) => <li key={t} className="mono rounded-full border border-white/40 bg-[#FBF8F2] px-5 py-2 text-sm text-zinc-200">{t}</li>)}
           </ul>
         </Reveal>
       </section>
 
       {/* cta */}
       <section className="relative overflow-hidden px-5 pb-10 pt-10">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(139,92,246,.3),transparent_60%)]" />
+        
         <div className="relative mx-auto max-w-4xl text-center">
           <Reveal>
-            <h2 className="font-display text-4xl font-extrabold uppercase leading-[0.95] text-white md:text-7xl">Want this for <span className="grad-text">your shop?</span></h2>
+            <h2 className="display text-4xl leading-[1] text-white md:text-7xl">Want this for <span className="serif-i text-[#B5482A]">your shop?</span></h2>
             <p className="mx-auto mt-6 max-w-xl text-zinc-400">I customise the ERP to your workflow and also build billing, inventory and web software for other kinds of business.</p>
-            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20enquiry`} className="mt-10 inline-flex items-center gap-3 break-all rounded-full bg-gradient-to-r from-[#C6A75E] to-[#E8DCC8] px-8 py-4 text-sm font-bold uppercase tracking-widest text-ink transition hover:shadow-[0_0_40px_rgba(198,167,94,.45)]">{profile.email}</a>
+            <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20enquiry`} className="pill solid mt-10 break-all">{profile.email}</a>
+            <p className="mono mt-4 text-sm text-zinc-400"><a href={profile.phoneHref} className="hover:text-[#B5482A]">{profile.phone}</a></p>
           </Reveal>
-          <footer className="mt-24 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-8 text-xs uppercase tracking-[0.25em] text-zinc-500 md:flex-row">
+          <footer className="mt-24 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-8 mono text-xs text-zinc-500 md:flex-row">
             <span>© {new Date().getFullYear()} {profile.brand}</span>
-            <a href="./index.html" className="text-[#C6A75E] hover:text-white">Back to portfolio</a>
+            <a href="./index.html" className="text-[#B5482A] hover:text-white">Back to portfolio</a>
             <span>{profile.name}</span>
           </footer>
         </div>

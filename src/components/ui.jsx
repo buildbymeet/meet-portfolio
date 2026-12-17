@@ -35,7 +35,7 @@ export function SectionTitle({ kanji, eyebrow, title }) {
   )
 }
 
-// bordered glass card with a mint spotlight that follows the mouse
+// paper card with a faint spotlight that follows the mouse
 export function Glass({ children, className = '' }) {
   const ref = useRef(null)
   const move = (e) => {
@@ -47,7 +47,7 @@ export function Glass({ children, className = '' }) {
     <div ref={ref} onMouseMove={move} className={`px-box group transition-colors duration-500 hover:border-blade/50 ${className}`}>
       <div
         className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-        style={{ background: 'radial-gradient(380px circle at var(--x,50%) var(--y,50%), rgba(198,167,94,.16), transparent 60%)' }}
+        style={{ background: 'radial-gradient(380px circle at var(--x,50%) var(--y,50%), rgba(181,72,42,.08), transparent 60%)' }}
       />
       <div className="relative">{children}</div>
     </div>
