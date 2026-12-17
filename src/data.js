@@ -15,7 +15,7 @@ export const profile = {
   phoneHref: 'tel:+917405750938',
   website: 'https://meet-portfolio.buildbymeet.workers.dev/',
   github: '', // intentionally not linked on the site
-  linkedin: '', // PLACEHOLDER: e.g. 'https://www.linkedin.com/in/yourname' (hidden while empty)
+  linkedin: 'https://www.linkedin.com/in/meet-dodiya-42821b1b8',
   instagram: '', // PLACEHOLDER: e.g. 'https://instagram.com/buildbymeet' (hidden while empty)
   // Replace these two files in /public/avatars with your own images (keep names, or change here)
   avatars: ['./avatars/avatar-1.svg', './avatars/avatar-2.svg'],
@@ -99,10 +99,7 @@ export const experience = [
   { place: 'BuildByMeet', role: 'Founder & Software Developer', date: '2025 - Present', s: 2025, e: 2026.9, live: true, text: 'Designing and building custom ERP, billing and web software for small and mid-size businesses.' },
   { place: 'Freelance Projects', role: 'Full-Stack Developer', date: '2023 - 2025', s: 2023, e: 2025, text: 'PLACEHOLDER: Delivered Java Spring Boot and React applications for retail clients.' },
 ]
-export const education = [
-  { place: 'University / College Name', role: 'Degree, Field of Study', date: 'Year - Year', text: 'PLACEHOLDER: Add your real education details here.' },
-  { place: 'Self-learning', role: 'Java, Spring Boot, React, PostgreSQL', date: 'Ongoing', text: 'Building real projects, reading docs and shipping software end to end.' },
-]
+export const education = [] // removed on purpose; the Education group hides while empty
 
 // Numbers shown in the stats grid. All counted from the two real repos; edit freely.
 export const stats = [
