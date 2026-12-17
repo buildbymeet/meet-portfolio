@@ -4,20 +4,20 @@ export default {
   theme: {
     extend: {
       colors: {
-        // light "paper and ink" theme. Names are kept from the old dark theme so every component re-colours at once.
-        ink: '#F4EFE6', // page background (paper)
-        panel: '#EAE3D5', // slightly darker paper
-        blade: '#B5482A', // brick red accent
-        gold: '#5F6F3F', // muted olive for small labels
-        white: '#1C1A17', // every text-white / border-white / bg-white tint becomes ink
-        zinc: { 100: '#2A2722', 200: '#3A362F', 300: '#4A453D', 400: '#645E53', 500: '#7A7468' },
+        // dark red-orange gradient theme (from the reference images). Names kept so every component re-colours at once.
+        ink: '#0B0605', // page background
+        panel: '#1B0E0A', // cards and stages
+        blade: '#FF5A14', // hot orange accent
+        gold: '#E39A1B', // amber second accent
+        white: '#F6F1EA', // warm white text
+        zinc: { 100: '#EDE6DC', 200: '#D6CEC3', 300: '#B9B1A6', 400: '#9A9288', 500: '#7C756C' },
       },
       fontFamily: {
-        display: ['Lora', 'Georgia', 'serif'],
-        body: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
-        serif: ['Lora', 'Georgia', 'serif'],
-        mono: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
-        jp: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
+        display: ['Anton', 'Impact', 'sans-serif'],
+        body: ['Montserrat', 'system-ui', 'sans-serif'],
+        serif: ['"Pinyon Script"', 'cursive'],
+        mono: ['Montserrat', 'system-ui', 'sans-serif'],
+        jp: ['Montserrat', 'system-ui', 'sans-serif'],
       },
     },
   },

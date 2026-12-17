@@ -51,7 +51,7 @@ export default function Nav() {
           >
             <div className="mx-auto grid min-h-full max-w-[90rem] items-center gap-12 md:grid-cols-[1.1fr_1fr]">
               <div>
-                <ul className="flex flex-col gap-1 text-3xl md:text-5xl">
+                <ul className="flex flex-col gap-1 text-4xl md:text-6xl">
                   {sections.map(([h, l], i) => (
                     <motion.li key={h} initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.05 + i * 0.05 }}>
                       <a href={h} onClick={(e) => go(e, h)} className="group flex items-baseline gap-4">

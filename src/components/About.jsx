@@ -10,8 +10,8 @@ export default function About() {
       </Reveal>
       <div className="mt-20 grid gap-px overflow-hidden rounded-2xl border border-white/15 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">
         {stats.map((s, i) => (
-          <Reveal key={s.label} delay={i * 0.08} className="bg-[#FBF8F2] p-6 py-10 md:p-8">
-            <p className="display text-5xl text-white md:text-6xl"><CountUp to={s.n} suffix={s.suffix} /></p>
+          <Reveal key={s.label} delay={i * 0.08} className="bg-[#1B0E0A] p-6 py-10 md:p-8">
+            <p className="display text-6xl text-white md:text-7xl"><CountUp to={s.n} suffix={s.suffix} /></p>
             <p className="mt-4 max-w-[16rem] text-white/60">{s.label}</p>
           </Reveal>
         ))}

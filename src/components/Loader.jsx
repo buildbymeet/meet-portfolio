@@ -30,19 +30,19 @@ export default function Loader({ onDone }) {
           <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full" aria-hidden>
             <defs>
               <linearGradient id="ld" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="1480" y2="0">
-                <stop offset="0" stopColor="#1C1A17" stopOpacity="0" />
-                <stop offset=".25" stopColor="#1C1A17" stopOpacity=".5" />
-                <stop offset=".75" stopColor="#B5482A" stopOpacity=".7" />
-                <stop offset="1" stopColor="#B5482A" stopOpacity="0" />
+                <stop offset="0" stopColor="#F6F1EA" stopOpacity="0" />
+                <stop offset=".25" stopColor="#F6F1EA" stopOpacity=".5" />
+                <stop offset=".75" stopColor="#FF5A14" stopOpacity=".7" />
+                <stop offset="1" stopColor="#FF5A14" stopOpacity="0" />
               </linearGradient>
             </defs>
             {[300, 450, 600].map((y, i) => (
               <motion.line key={y} x1="120" x2="1480" y1={y} y2={y} stroke="url(#ld)" strokeWidth="1" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1.4, delay: i * 0.15 }} />
             ))}
-            <motion.circle cx="800" cy="450" r="230" fill="none" stroke="#1C1A17" strokeOpacity=".3" strokeDasharray="4 10" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 2 }} />
-            <motion.circle cx="800" cy="450" r="120" fill="none" stroke="#B5482A" strokeOpacity=".6" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 2.2 }} />
+            <motion.circle cx="800" cy="450" r="230" fill="none" stroke="#F6F1EA" strokeOpacity=".3" strokeDasharray="4 10" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 2 }} />
+            <motion.circle cx="800" cy="450" r="120" fill="none" stroke="#FF5A14" strokeOpacity=".6" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 2.2 }} />
             {Array.from({ length: 14 }).map((_, i) => (
-              <motion.line key={i} x1={300 + i * 60} y1="800" x2={420 + i * 60} y2="680" stroke="#1C1A17" strokeOpacity=".2" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1, delay: 0.5 + i * 0.05 }} />
+              <motion.line key={i} x1={300 + i * 60} y1="800" x2={420 + i * 60} y2="680" stroke="#F6F1EA" strokeOpacity=".2" initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1, delay: 0.5 + i * 0.05 }} />
             ))}
           </svg>
           <p className="mono absolute left-6 top-6 text-[.7rem] text-white/55 md:left-[4.5rem] md:top-9">Meet Dodiya, BuildByMeet</p>

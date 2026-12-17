@@ -35,7 +35,7 @@ export default function Timeline() {
     <section id="journey" className="glass-sec border-t border-white/10 px-6 py-24 md:px-[4.5rem] md:py-36">
       <div className="grid gap-y-6 md:grid-cols-12 md:gap-x-6">
         <Reveal className="md:col-span-4"><p className="mono text-sm text-blade">06 / Journey</p></Reveal>
-        <Reveal className="md:col-span-8"><h2 className="display text-[clamp(1.7rem,3.6vw,2.9rem)] leading-[1] text-white">How I got here</h2></Reveal>
+        <Reveal className="md:col-span-8"><h2 className="display text-[clamp(2.2rem,5vw,4rem)] leading-[1] text-white">How I got here</h2></Reveal>
       </div>
 
       <div className="relative mt-16">

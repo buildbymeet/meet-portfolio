@@ -7,7 +7,7 @@ function Row({ items, cls }) {
     <div className="marquee-wrap overflow-hidden py-3 [mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)]">
       <div className={`flex w-max gap-4 ${cls}`}>
         {list.map(([label, slug], i) => (
-          <div key={i} className="mono flex items-center gap-3 rounded-full border border-white/40 bg-[#FBF8F2] px-6 py-3 text-sm text-zinc-100 transition hover:border-blade hover:text-blade">
+          <div key={i} className="mono flex items-center gap-3 rounded-full border border-white/40 bg-[#1B0E0A] px-6 py-3 text-sm text-zinc-100 transition hover:border-blade hover:text-blade">
             <img src={`https://cdn.simpleicons.org/${slug}/1c1a17`} alt="" width="20" height="20" loading="lazy" onError={(e) => (e.currentTarget.style.display = 'none')} className="h-5 w-5" />
             {label}
           </div>
