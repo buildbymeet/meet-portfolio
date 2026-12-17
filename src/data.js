@@ -83,7 +83,7 @@ export const projects = [
   {
     no: '01', category: 'ERP · Retail · Jewellery', title: 'Jay Jewellers ERP',
     text: 'Full retail ERP for a jewellery business: items, barcodes, stock, daily metal rates, purchase, sales invoices, payments and ledgers.',
-    tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker'], image: './demo/shots/dashboard.png', demo: './jewellery-erp.html', link: '',
+    tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Redis', 'Docker'], image: './demo/shots-v2/dashboard.png', demo: './jewellery-erp.html', link: '',
   },
   {
     no: '02', category: 'Mobile App · Attendance · HR', title: 'Attendance App',

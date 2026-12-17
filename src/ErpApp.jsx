@@ -78,8 +78,8 @@ export default function ErpApp() {
       <section id="demo" className="relative mx-auto max-w-5xl px-5 pb-28">
         <Reveal>
           <div className="rounded-2xl border border-white/70 bg-[#FBF8F2] p-2 shadow-[5px_5px_0_rgba(28,26,23,.14)]">
-            <video className="w-full rounded-xl bg-panel" controls playsInline preload="metadata" poster="./demo/shots/dashboard.png">
-              <source src="./demo/jewellery-erp-demo.webm" type="video/webm" />
+            <video className="w-full rounded-xl bg-panel" controls playsInline preload="metadata" poster="./demo/shots-v2/dashboard.png">
+              <source src="./demo/jewellery-erp-demo-v2.webm" type="video/webm" />
               Your browser can't play this video.
             </video>
           </div>
@@ -118,7 +118,7 @@ export default function ErpApp() {
         <div className="grid gap-10 md:grid-cols-2">
           {shots.map(([file, title, text], i) => (
             <Reveal key={file} delay={(i % 2) * 0.1}>
-              <BrowserFrame src={`./demo/shots/${file}.png`} alt={`${title} screen of the jewellery ERP`} />
+              <BrowserFrame src={`./demo/shots-v2/${file}.png`} alt={`${title} screen of the jewellery ERP`} />
               <h3 className="display mt-5 text-2xl text-white">{title}</h3>
               <p className="text-sm text-zinc-400">{text}</p>
             </Reveal>
