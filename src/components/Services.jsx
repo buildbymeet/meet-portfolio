@@ -37,8 +37,8 @@ export default function Services() {
           <AnimatePresence mode="wait">
             <motion.article key={i} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -30 }} transition={{ duration: 0.5 }} className="max-w-2xl">
               <p className="mono text-sm text-blade">{String(i + 1).padStart(2, '0')} of {String(services.length).padStart(2, '0')}</p>
-              <h2 className="display mt-4 text-[clamp(2.4rem,5vw,4.6rem)] leading-[1.02] text-white">{s.title}</h2>
-              <p className="mt-6 text-[clamp(1rem,1.3vw,1.25rem)] leading-[1.8] text-white/85">{s.text}</p>
+              <h2 className="display mt-4 text-[clamp(1.6rem,3vw,2.6rem)] leading-[1.02] text-white">{s.title}</h2>
+              <p className="mt-6 text-[clamp(.95rem,1.1vw,1.05rem)] leading-[1.8] text-white/85">{s.text}</p>
               <div className="mt-6 flex flex-wrap gap-2">{tags[i].map((t) => <span key={t} className="tag">{t}</span>)}</div>
             </motion.article>
           </AnimatePresence>

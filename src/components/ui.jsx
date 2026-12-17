@@ -29,7 +29,7 @@ export function SectionTitle({ kanji, eyebrow, title }) {
         <p className="mono mt-2 text-sm text-white/50">{eyebrow}</p>
       </Reveal>
       <Reveal className="md:col-span-8">
-        <h2 className="display text-[clamp(2.5rem,6.4vw,5.8rem)] leading-[1] text-white">{title}</h2>
+        <h2 className="display text-[clamp(1.7rem,3.6vw,2.9rem)] leading-[1] text-white">{title}</h2>
       </Reveal>
     </div>
   )

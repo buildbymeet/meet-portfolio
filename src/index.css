@@ -26,9 +26,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (pointer: fine) { html, a, button, [data-cursor] { cursor: none; } }
 
 /* ---------- type helpers ---------- */
-.mono, .tag, .pill, .nav-link, dt { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-weight: 400; }
-.display { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; letter-spacing: -0.035em; }
-.serif-i { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.mono, .tag, .pill, .nav-link, dt { font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 500; }
+.display { font-family: 'Lora', Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+.serif-i { font-family: 'Lora', Georgia, serif; font-style: italic; font-weight: 500; letter-spacing: 0; }
 .stroke-text { -webkit-text-stroke: 1px rgba(28,26,23,.35); color: transparent; }
 /* hand-drawn underline under a word */
 .scribble { position: relative; white-space: nowrap; }
@@ -42,7 +42,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .ticks { position: fixed; left: 0; top: 30%; width: 14px; height: 40%; z-index: 20; pointer-events: none; background: repeating-linear-gradient(rgba(28,26,23,.45) 0 1px, transparent 1px 14px); }
 .side-label {
   position: fixed; left: 1.2rem; top: 50%; z-index: 20; pointer-events: none;
-  font: 400 .72rem 'IBM Plex Mono', monospace; letter-spacing: .12em; color: rgba(28,26,23,.6);
+  font: 500 .78rem 'Source Sans 3', sans-serif; letter-spacing: .06em; color: rgba(28,26,23,.6);
   writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg);
 }
 

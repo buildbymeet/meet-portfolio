@@ -20,7 +20,7 @@ export default function Projects() {
                 className={`group flex w-full items-baseline gap-5 py-5 text-left transition-all duration-300 ${a === i ? 'translate-x-3 text-white' : 'text-white/25 hover:text-white/60'}`}
               >
                 <span className="mono text-sm text-blade">{x.no}</span>
-                <span className="display text-[clamp(2rem,4.8vw,4.4rem)] leading-[1.02]">{x.title}</span>
+                <span className="display text-[clamp(1.4rem,2.8vw,2.4rem)] leading-[1.02]">{x.title}</span>
               </button>
             </li>
           ))}

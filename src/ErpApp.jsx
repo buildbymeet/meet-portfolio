@@ -61,7 +61,7 @@ export default function ErpApp() {
             <Gem size={14} className="text-[#B5482A]" /> Software for jewellery shops
           </motion.p>
           <motion.h1 initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1, duration: 0.8 }}
-            className="display text-5xl leading-[1] text-white md:text-8xl">
+            className="display text-4xl leading-[1.05] text-white md:text-6xl">
             Billing, stock and rates<br />for <span className="serif-i text-[#B5482A]">jewellery shops.</span>
           </motion.h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mx-auto mt-8 max-w-2xl text-lg text-zinc-400">
@@ -91,7 +91,7 @@ export default function ErpApp() {
       <section className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-5 pb-28 md:grid-cols-4">
         {[['28', 'database tables'], ['11', 'ERP modules'], ['JWT', 'secured login'], ['1 day', 'rate setup, then automatic']].map(([n, l], i) => (
           <Reveal key={l} delay={i * 0.08}>
-            <Glass className="p-6 text-center"><p className="display text-4xl text-[#B5482A]">{n}</p><p className="mono mt-2 text-sm text-zinc-400">{l}</p></Glass>
+            <Glass className="p-6 text-center"><p className="display text-3xl text-[#B5482A]">{n}</p><p className="mono mt-2 text-sm text-zinc-400">{l}</p></Glass>
           </Reveal>
         ))}
       </section>
@@ -119,7 +119,7 @@ export default function ErpApp() {
           {shots.map(([file, title, text], i) => (
             <Reveal key={file} delay={(i % 2) * 0.1}>
               <BrowserFrame src={`./demo/shots-v2/${file}.png`} alt={`${title} screen of the jewellery ERP`} />
-              <h3 className="display mt-5 text-2xl text-white">{title}</h3>
+              <h3 className="display mt-5 text-lg text-white">{title}</h3>
               <p className="text-sm text-zinc-400">{text}</p>
             </Reveal>
           ))}
@@ -130,7 +130,7 @@ export default function ErpApp() {
       <section className="mx-auto max-w-4xl px-5 pb-28 text-center">
         <Reveal>
           <p className="mono mb-4 flex items-center justify-center gap-2 text-sm text-[#B5482A]"><BadgeCheck size={16} /> Built to last</p>
-          <h2 className="display mb-8 text-3xl text-white md:text-5xl">Proven, boring technology</h2>
+          <h2 className="display mb-8 text-2xl text-white md:text-4xl">Proven, boring technology</h2>
           <ul className="flex flex-wrap justify-center gap-3">
             {stack.map((t) => <li key={t} className="mono rounded-full border border-white/40 bg-[#FBF8F2] px-5 py-2 text-sm text-zinc-200">{t}</li>)}
           </ul>
@@ -142,7 +142,7 @@ export default function ErpApp() {
         
         <div className="relative mx-auto max-w-4xl text-center">
           <Reveal>
-            <h2 className="display text-4xl leading-[1] text-white md:text-7xl">Want this for <span className="serif-i text-[#B5482A]">your shop?</span></h2>
+            <h2 className="display text-3xl leading-[1.1] text-white md:text-5xl">Want this for <span className="serif-i text-[#B5482A]">your shop?</span></h2>
             <p className="mx-auto mt-6 max-w-xl text-zinc-400">I customise the ERP to your workflow and also build billing, inventory and web software for other kinds of business.</p>
             <a href={`mailto:${profile.email}?subject=Jewellery%20ERP%20enquiry`} className="pill solid mt-10 break-all">{profile.email}</a>
             <p className="mono mt-4 text-sm text-zinc-400"><a href={profile.phoneHref} className="hover:text-[#B5482A]">{profile.phone}</a></p>
