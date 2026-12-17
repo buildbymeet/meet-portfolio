@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import {
-  ArrowLeft, ArrowUpRight, BadgeCheck, Barcode, Coins, FileSpreadsheet, Gem, Lock, Receipt, ShoppingCart, Users, Wallet,
+  ArrowLeft, ArrowUpRight, BadgeCheck, Barcode, Coins, Gem, Lock, Receipt, ShoppingCart, Store, Users, Wallet,
 } from 'lucide-react'
 import Cursor from './components/Cursor.jsx'
 import { Glass, Reveal, SectionTitle } from './components/ui.jsx'
@@ -13,7 +13,7 @@ const features = [
   { icon: ShoppingCart, title: 'Purchases and suppliers', text: 'Record purchases from suppliers and see stock update right away.' },
   { icon: Users, title: 'Customers and loyalty', text: 'PAN and GST are filled in automatically on invoices, with loyalty points per customer.' },
   { icon: Wallet, title: 'Payments and dues', text: 'Cash, card, online and cheque payments, balance due and reminder dates.' },
-  { icon: FileSpreadsheet, title: 'Excel import and CSV export', text: 'Move old sales data in from Excel and export invoice lists to CSV.' },
+  { icon: Store, title: 'Shopify and Excel', text: 'Connects to a Shopify store so online and shop stock stay in step. Old sales come in from Excel, lists go out as CSV.' },
   { icon: Lock, title: 'Secure by design', text: 'JWT login, role-based access, transactional saves so stock is never double-sold.' },
 ]
 
@@ -27,7 +27,7 @@ const shots = [
   ['customers', 'Customers', 'PAN, GST and loyalty points.'],
 ]
 
-const stack = ['Java 17', 'Spring Boot 3', 'React 18', 'Tailwind CSS', 'PostgreSQL', 'Redis', 'Flyway', 'Docker']
+const stack = ['Shopify', 'Java 17', 'Spring Boot 3', 'React 18', 'Tailwind CSS', 'PostgreSQL', 'Redis', 'Flyway', 'Docker']
 
 function BrowserFrame({ src, alt }) {
   return (
